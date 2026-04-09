@@ -16,10 +16,13 @@ const navLinks = [
 ];
 
 const servicesDropdown = [
-  { name: "Material Testing", href: "/services#material-testing" },
-  { name: "Material Management", href: "/services#material-management" },
-  { name: "Surveying", href: "/services#surveying" },
-  { name: "Instrumentation", href: "/services#instrumentation" },
+  { name: "Pipeline Leak Detection & Ultrasonic Systems", href: "/services#pipeline-leak-detection" },
+  { name: "Equipment Condition Monitoring & Vibration Testing", href: "/services#equipment-condition-monitoring" },
+  { name: "Dynamic Balancing (Rotors, Shafts, Bearings)", href: "/services#dynamic-balancing" },
+  { name: "Non-Destructive Testing (NDT)", href: "/services#non-destructive-testing" },
+  { name: "OES (Optical Emission Spectroscopy)", href: "/services#oes" },
+  { name: "Dimensional Measurements (Precision Metrology)", href: "/services#dimensional-measurements" },
+  { name: "Hydrostatic Pressure Testing", href: "/services#hydrostatic-pressure-testing" },
 ];
 
 export default function Navbar() {
@@ -52,7 +55,7 @@ export default function Navbar() {
               <span className="text-white font-bold text-xl">AT</span>
             </div>
             <div className="flex flex-col">
-              <span className={`font-bold text-lg leading-tight ${isScrolled ? "text-[#1e3a8a]" : "text-white"}`}>
+              <span className={`font-bold text-lg leading-tight ${isScrolled ? "text-gray-900" : "text-white"}`}>
                 Accurate Testing
               </span>
               <span className={`text-xs ${isScrolled ? "text-gray-500" : "text-gray-200"}`}>
@@ -71,7 +74,7 @@ export default function Navbar() {
                   pathname === link.href
                     ? "text-[#1e3a8a] bg-[#1e3a8a]/10"
                     : isScrolled
-                    ? "text-gray-700 hover:text-[#1e3a8a]"
+                    ? "text-gray-900 hover:text-[#1e3a8a]"
                     : "text-white hover:text-white"
                 }`}
               >
@@ -85,8 +88,8 @@ export default function Navbar() {
               onMouseEnter={() => setIsServicesOpen(true)}
               onMouseLeave={() => setIsServicesOpen(false)}
             >
-              <button className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-[#1e3a8a]/10 flex items-center gap-1 ${
-                isScrolled ? "text-gray-700 hover:text-[#1e3a8a]" : "text-white hover:text-white"
+              <button               className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-[#1e3a8a]/10 flex items-center gap-1 ${
+                isScrolled ? "text-gray-900 hover:text-[#1e3a8a]" : "text-white hover:text-white"
               }`}>
                 Services <ChevronDown size={16} />
               </button>
@@ -127,9 +130,9 @@ export default function Navbar() {
             className="lg:hidden p-2 rounded-lg hover:bg-[#1e3a8a]/10"
           >
             {isMobileMenuOpen ? (
-              <X className={isScrolled ? "text-gray-700" : "text-white"} size={24} />
+              <X className={isScrolled ? "text-gray-900" : "text-white"} size={24} />
             ) : (
-              <Menu className={isScrolled ? "text-gray-700" : "text-white"} size={24} />
+              <Menu className={isScrolled ? "text-gray-900" : "text-white"} size={24} />
             )}
           </button>
         </div>
